@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "nom": "Leanne Graham",
+        "ville": "Gwenborough",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 55.0,
+        "albums": 10
+    },
+    {
+        "id": 2,
+        "nom": "Ervin Howell",
+        "ville": "Wisokyburgh",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 40.0,
+        "albums": 10
+    },
+    {
+        "id": 3,
+        "nom": "Clementine Bauch",
+        "ville": "McKenziehaven",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 35.0,
+        "albums": 10
+    },
+    {
+        "id": 4,
+        "nom": "Patricia Lebsack",
+        "ville": "South Elvis",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 30.0,
+        "albums": 10
+    },
+    {
+        "id": 5,
+        "nom": "Chelsey Dietrich",
+        "ville": "Roscoeview",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 60.0,
+        "albums": 10
+    },
+    {
+        "id": 6,
+        "nom": "Mrs. Dennis Schulist",
+        "ville": "South Christy",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 30.0,
+        "albums": 10
+    },
+    {
+        "id": 7,
+        "nom": "Kurtis Weissnat",
+        "ville": "Howemouth",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 45.0,
+        "albums": 10
+    },
+    {
+        "id": 8,
+        "nom": "Nicholas Runolfsdottir V",
+        "ville": "Aliyaview",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 55.0,
+        "albums": 10
+    },
+    {
+        "id": 9,
+        "nom": "Glenna Reichert",
+        "ville": "Bartholomebury",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 40.0,
+        "albums": 10
+    },
+    {
+        "id": 10,
+        "nom": "Clementina DuBuque",
+        "ville": "Lebsackbury",
+        "articles": 10,
+        "commentaires_recus": 50,
+        "taches": 20,
+        "taux_termine": 60.0,
+        "albums": 10
+    }
+]

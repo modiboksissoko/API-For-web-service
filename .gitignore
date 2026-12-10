@@ -1,0 +1,39 @@
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Variables d'environnement et secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Dépendances et paquets
+node_modules/
+vendor/
+venv/
+.venv/
+env/
+
+# Fichiers de compilation et caches
+dist/
+build/
+out/
+target/
+__pycache__/
+*.py[cod]
+.next/
+.nuxt/
+.cache/
+
+# Logs et rapports
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
